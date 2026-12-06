@@ -1,0 +1,14 @@
+name: PixelUHC
+version: 1.0.0
+main: dk.pixelsmp.uhc.UHCPlugin
+api-version: '1.21'
+description: UHC solo-mode med grace-periode og deathmatch
+commands:
+  uhc:
+    description: Styr UHC-spillet
+    usage: /uhc <start|stop|status|reload>
+    permission: uhc.admin
+permissions:
+  uhc.admin:
+    description: Giver adgang til /uhc
+    default: op

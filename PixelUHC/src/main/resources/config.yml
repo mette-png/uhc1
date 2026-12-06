@@ -1,0 +1,49 @@
+# ===== PixelUHC =====
+# Alle tider er i sekunder.
+
+# Mindste antal spillere online for at /uhc start virker (saet til 1 under test)
+min-spillere: 2
+
+tider:
+  start-nedtaelling: 10
+  grace-periode: 600                # 10 minutter uden PvP
+  til-deathmatch-efter-grace: 1200  # 20 minutter efter grace slutter
+  deathmatch-nedtaelling: 10
+  slut-forsinkelse: 15              # tid fra vinder fundet til alle sendes til lobby
+  genforbindelses-tid: 120          # hvor laenge en spiller kan vaere offline foer vedkommende er ude
+
+# Saet rigtige koordinater ind her naar mappet er klar.
+lokationer:
+  lobby:
+    world: world
+    x: 0
+    y: 0
+    z: 0
+    yaw: 0
+    pitch: 0
+  start:
+    world: world
+    x: 0
+    y: 0
+    z: 0
+    yaw: 0
+    pitch: 0
+  deathmatch:
+    world: world
+    x: 0
+    y: 0
+    z: 0
+    yaw: 0
+    pitch: 0
+
+lobby:
+  gamemode: ADVENTURE
+  teleport-ved-join: true
+
+scoreboard:
+  titel: "UHC"
+  ip: "pixelsmp.dk"
+
+# Forberedt til senere - har endnu ingen effekt i solo-mode
+teams:
+  aktiveret: false
