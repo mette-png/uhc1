@@ -286,11 +286,11 @@ public final class GameManager {
             PlayerData kd = players.get(killer.getUniqueId());
             if (kd != null) {
                 kd.addKill();
-                killer.sendMessage(msg("Du dræbte " + victim.getName() + "! (" + kd.getKills() + " kills)"));
+                killer.sendMessage(msg("Du SMADREDE " + victim.getName() + "! (" + kd.getKills() + " kills)"));
             }
         }
 
-        broadcast(victim.getName() + " er elimineret! " + getAliveCount() + " spillere tilbage.");
+        broadcast(victim.getName() + " er desværre ude! " + getAliveCount() + " spillere tilbage.");
 
         // Vent til næste tick så death-eventet kan blive færdigt
         Bukkit.getScheduler().runTask(plugin, this::checkWin);
@@ -340,7 +340,7 @@ public final class GameManager {
                 PlayerData d = players.get(e.getKey());
                 if (d != null && d.isAlive()) {
                     d.setAlive(false);
-                    broadcast(d.getName() + " er elimineret (afbrød forbindelsen). "
+                    broadcast(d.getName() + " er elimineret (disconnectede). "
                             + getAliveCount() + " spillere tilbage.");
                     changed = true;
                 }
